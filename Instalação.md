@@ -24,7 +24,6 @@ Antes de começar, você precisa ter instalado:
 
 Abra seu terminal e clone os três repositórios:
 
-```bash
 git clone https://github.com/Engenheiros-de-Prompt/Back-End.git
 git clone https://github.com/Engenheiros-de-Prompt/Front-End.git
 git clone https://github.com/Engenheiros-de-Prompt/Extensao-FeedBadger.git
@@ -100,6 +99,7 @@ Após seguir os passos acima, você terá o ambiente completo do FeedBadger func
     ✅ Extensão instalada e funcionando no navegador
 
 Agora você está pronto para utilizar e desenvolver o FeedBadger! 🎉
+
 📎 Repositórios do Projeto
 
     🔙 Back-End
