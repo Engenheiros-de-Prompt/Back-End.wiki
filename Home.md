@@ -29,7 +29,11 @@ A API foi construída com foco em simplicidade, segurança e desempenho. Ela é 
 
 Use o menu lateral ou os links abaixo para navegar pela documentação detalhada:
 
-- ⚙️ [Estrutura do Banco de Dados](./Banco-de-Dados)
+- 🏠 [Home](./Home)
+- ⚙️ [Instalação](./Instalacao)
+- 🏗️ [Arquitetura](./Arquitetura)
+- 💾 [Estrutura do Banco de Dados](./Banco-de-Dados)
+- ❓ [FAQ / Resolução de Problemas](./FAQ)
 
 ---
 
