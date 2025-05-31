@@ -29,8 +29,6 @@ A API foi construída com foco em simplicidade, segurança e desempenho. Ela é 
 
 Use o menu lateral ou os links abaixo para navegar pela documentação detalhada:
 
-- 📩 [Endpoints de Feedback](./Endpoints-Feedback)
-- 👥 [Gerenciamento de Usuários e Times](./Usuarios-Times)
 - ⚙️ [Estrutura do Banco de Dados](./Banco-de-Dados)
 
 ---
