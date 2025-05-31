@@ -47,7 +47,7 @@ src/
 ├── database/
 │   └── connection.js
 └── app.js
-
+```plaintext
 ---
 
 ✅ Por que escolhemos essa arquitetura?
