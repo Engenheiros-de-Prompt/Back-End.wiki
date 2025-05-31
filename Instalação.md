@@ -28,7 +28,9 @@ git clone https://github.com/Engenheiros-de-Prompt/Back-End.git
 git clone https://github.com/Engenheiros-de-Prompt/Front-End.git
 git clone https://github.com/Engenheiros-de-Prompt/Extensao-FeedBadger.git
 
-🧠 Passo 2 — Configurar e rodar o Back-End
+---
+
+## 🧠 Passo 2 — Configurar e rodar o Back-End
 
     Acesse a pasta:
 
@@ -56,7 +58,9 @@ npm run dev
 
 🔗 O backend deve rodar em http://localhost:5173
 
-🖼️ Passo 3 — Rodar o Front-End
+---
+
+## 🖼️ Passo 3 — Rodar o Front-End
 
     Em uma nova aba do terminal, acesse a pasta:
 
@@ -74,7 +78,9 @@ npm run dev
 
     ⚠️ Certifique-se de que o backend esteja rodando antes de abrir o front.
 
-🧩 Passo 4 — Instalar a extensão do Chrome
+---
+
+## 🧩 Passo 4 — Instalar a extensão do Chrome
 
     Abra o Chrome e vá até: chrome://extensions
 
